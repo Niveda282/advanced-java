@@ -1,0 +1,75 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:500px;
+    margin:50px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+h1{
+    text-align:center;
+}
+
+.input-section{
+    display:flex;
+    gap:10px;
+}
+
+#taskInput{
+    flex:1;
+    padding:10px;
+    font-size:16px;
+}
+
+#addBtn{
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+.filters{
+    margin-top:20px;
+    text-align:center;
+}
+
+.filter-btn{
+    padding:8px 15px;
+    margin:5px;
+    cursor:pointer;
+}
+
+.filter-btn.active{
+    background:#007bff;
+    color:white;
+}
+
+#taskList{
+    list-style:none;
+    padding:0;
+    margin-top:20px;
+}
+
+.task{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#eee;
+    padding:10px;
+    margin-bottom:10px;
+    border-radius:5px;
+}
+
+.completed span{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.actions button{
+    margin-left:5px;
+    cursor:pointer;
+}
